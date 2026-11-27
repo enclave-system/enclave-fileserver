@@ -29,3 +29,7 @@ a signed unified kernel image, a dm-verity protected read-only `/usr` and TPM-bo
 ## Changelog
 
 See [CHANGELOG.md](CHANGELOG.md).
+
+## License
+
+Apache License 2.0, see [LICENSE](LICENSE). Derivative works must keep the [NOTICE](NOTICE) file and credit Enclave as their origin.
